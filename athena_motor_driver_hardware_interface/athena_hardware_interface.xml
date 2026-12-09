@@ -1,0 +1,9 @@
+<library path="athena_motor_driver_hardware_interface">
+  <class name="athena_motor_driver_hardware_interface/AthenaHardwareInterface"
+         type="athena_hardware_interface::AthenaHardwareInterface"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Hardware interface for the Athena robot.
+    </description>
+  </class>
+</library>
